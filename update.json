@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "version": "1.543",
+ "tag": "v1.543",
+ "published_at": "2026-12-31T12:06:28+08:00",
+ "repo": "xingliuyun/pcr-labyrinth-releases",
+ "release_url": "https://github.com/xingliuyun/pcr-labyrinth-releases/releases/tag/v1.543",
+ "title": "v1.543",
+ "notes": "## PCR 黎明界助手 v1.543（国服客户端 12.6.1 / masterdb 202612301934）\n\n### 本版变化\n- **内置刷开局模块**：客户端「刷开局」页直接可用，无需再额外放置 `reroll_tool` 目录；填入自己的游戏账号凭据即可（凭据仅保存在本机安装目录）。\n- 安装向导：简体中文，支持自定义安装目录；更新包自动沿用已安装目录。\n- README 重写：国服 / 全自动定位，风险警告置顶高亮。\n\n### 文件与校验\n- `PCRLabyrinth_Setup_v1.543.exe` — 完整安装包（首次安装或换游戏包，约 801 MB）\n- `PCRLabyrinth_Update_v1.543.exe` — 增量更新包（约 5 MB；只覆盖代码/表/默认配置与刷开局代码，不动 runtime/数据/素材，保留用户配置与战绩）\n- `SHA256SUMS.txt` / `VERSION.json` / `USAGE.txt`\n\n### sha256\n- Setup: `d9ba3ffbf57263d8dafda7dc9135a5dffccc53c850781bf2874596a0c89060ef`\n- Update: `25a3cda4e80e6b1c11abb9630e3d4198ea0fa967926e760efb0bffd3d87e6897`\n\n### 使用前提与警告\n- MuMu 模拟器 12（x86_64、开启 root）、国服客户端 12.6.1、自己的游戏账号\n- 安装包未签名，首次运行 SmartScreen 选「更多信息 → 仍要运行」\n- **注入/自动操作存在封号与合规风险，仅限个人自用，禁止公开传播；详见 README 风险警告**\n",
+ "game_version": "12.6.1",
+ "db_version": "202612301934",
+ "min_version": "0.0.0",
+ "full_required": false,
+ "assets": {
+  "update": {
+   "name": "PCRLabyrinth_Update_v1.543.exe",
+   "size": 4982330,
+   "sha256": "25a3cda4e80e6b1c11abb9630e3d4198ea0fa967926e760efb0bffd3d87e6897"
+  },
+  "full": {
+   "name": "PCRLabyrinth_Setup_v1.543.exe",
+   "size": 801511873,
+   "sha256": "d9ba3ffbf57263d8dafda7dc9135a5dffccc53c850781bf2874596a0c89060ef"
+  }
+ }
+}
